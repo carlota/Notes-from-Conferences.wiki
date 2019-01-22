@@ -140,12 +140,15 @@ Paul: Special Ops Community Profile can easily apply to InfoSec…
 Special Ops has a bifurcated role:  Precision strikes to recover/rescue vs. Long-term war engagements
 
 Nina worries about Increasing Pressure on the Community:
+
 **Balanced Professionalization**
 * Old School doesn’t like the growth of the classroom security cultures
 * New School isn’t aware of the discussions you’ve had, battles you’ve been fighting
+
 **Mission or Money**
 * What part of your heart is going to stay true to the mission vs. what part of you needs to pay bills at the end of the day?
 * Who’s playing on the dark side?  Do you know who’s playing on the dark side?  The dark side pays better...
+
 **Prestige vs Reputation**
 * Both systems prevalent in the community
 * Reputation: Good solid work, known by others, credible 
