@@ -129,10 +129,13 @@ You say Deviant like it’s a bad thing
 Someone or something that deviates from the norm
 Especially: a person who differs markedly from what is considered normal or acceptable
 Synonyms: aberrant, anomalous, atypical, irregular, untypical
-> Goodness comes from deviance, but deviance requires guidance
-How do you keep the community healthy, doing more good than harm
+
+**Goodness comes from deviance, but deviance requires guidance**
+
+How do you keep the community healthy, doing more good than harm?
+
 Paul: Special Ops Community Profile can easily apply to InfoSec…
-Risk-seeking; harbors a disdain for authority; exhibits mischievous cleverness; relationship with alcohol,; maintains a nearly-defiant adherence to core principles; solves problems in unanticipated ways; reputation established via demonstration of deep skills; capacity to operate unchecked and to do great damage; preference for anonymity
+> Risk-seeking; harbors a disdain for authority; exhibits mischievous cleverness; relationship with alcohol,; maintains a nearly-defiant adherence to core principles; solves problems in unanticipated ways; reputation established via demonstration of deep skills; capacity to operate unchecked and to do great damage; preference for anonymity
 
 Special Ops has a bifurcated role:  Precision strikes to recover/rescue vs. Long-term war engagements
 
