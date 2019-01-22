@@ -1,4 +1,4 @@
-###BECs and Beyond: Investigating & Defending Office 365
+**BECs and Beyond: Investigating & Defending Office 365**
 Doug Bienstock - Mandiant @dougSec (Principal Consultant - 4 yrs at Mandiant)
 (Not here: Josh Madeley - @madeleyjosh)
 
@@ -19,7 +19,7 @@ Some highlights for analysts:
 
 ***
 
-Ground Truth
+**Ground Truth**
 18 vendors, 6k firmware images, 2.7M binaries & a flaw in the Linux/MIPS stack
 
 Presenters:
@@ -53,7 +53,7 @@ Calls to Action:
 
 ***
 
-# Automated Code Architecture Recovery
+**Automated Code Architecture Recovery**
 @evm_Sec, eve.ftw@gmail.com
 John Hopkins
 
@@ -67,7 +67,7 @@ Beta reverse engineering tool to take binaries and chunk them up for reverse eng
 
 ***
 
-High Confidence Malware Attribution using the Rich Header
+**High Confidence Malware Attribution using the Rich Header**
 Kevin Bilzer, RJ Joyce, and Seamus Burke
 
 Analysts testing the use of Microsoft’s obfuscated/undocumented Rich Header from the PE File to compare/group malware samples. 
@@ -91,7 +91,7 @@ Needs more data/testing to confirm
 
 ***
 
-## 24/7 CTI: Operationalizing Cyber Threat Intel
+**24/7 CTI: Operationalizing Cyber Threat Intel**
 Xena Olsen
 
 Leverage your SOC to do the tier 1 CTI triage. Benefits:
