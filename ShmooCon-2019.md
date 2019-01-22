@@ -116,3 +116,54 @@ Tier 1 Task Management
 * Report Generation: daily threat report, emerging threats, technical summary
 * Perform initial analysis on hits to intel & escalate to DFIR
 * CTI Analyst Tier 1 Shift Turnover
+
+***
+
+Mentoring The Intelligent Deviant
+Nina Kollars: Teachy Mentor-Type (Political Scientist, Professor)
+Paul Brister - Breaks Things Mentor-Type (Retired Special Ops)
+
+The opinions expressed today do not rep the US Defense, DoD, Navy College, etc.
+
+You say Deviant like it’s a bad thing
+Someone or something that deviates from the norm
+Especially: a person who differs markedly from what is considered normal or acceptable
+Synonyms: aberrant, anomalous, atypical, irregular, untypical
+> Goodness comes from deviance, but deviance requires guidance
+How do you keep the community healthy, doing more good than harm
+Paul: Special Ops Community Profile can easily apply to InfoSec…
+Risk-seeking; harbors a disdain for authority; exhibits mischievous cleverness; relationship with alcohol,; maintains a nearly-defiant adherence to core principles; solves problems in unanticipated ways; reputation established via demonstration of deep skills; capacity to operate unchecked and to do great damage; preference for anonymity
+
+Special Ops has a bifurcated role:  Precision strikes to recover/rescue vs. Long-term war engagements
+
+Nina worries about Increasing Pressure on the Community:
+**Balanced Professionalization**
+* Old School doesn’t like the growth of the classroom security cultures
+* New School isn’t aware of the discussions you’ve had, battles you’ve been fighting
+**Mission or Money**
+* What part of your heart is going to stay true to the mission vs. what part of you needs to pay bills at the end of the day?
+* Who’s playing on the dark side?  Do you know who’s playing on the dark side?  The dark side pays better...
+**Prestige vs Reputation**
+* Both systems prevalent in the community
+* Reputation: Good solid work, known by others, credible 
+* Prestige:  Rockstar-ism, wizardry - makes it competitive, ugly for newcomers
+
+**Coping with Cleverness**
+InfoSec needs to adopt Special Ops Role Specialization
+* Up and Out = Greybeards = officers, educated, usually only sees 3-4 years on a battlefield, give room for the young’ns to move
+* Down and In = Silverbacks = senior enlisted, 8-20 yrs battlefield experience, has reputation/power to shape the community
+* Straight Ahead = Sled dogs = young junior enlisted, deviants, only responsibility is to pull the sled; focus on yourself, increase your skills, experience and keep us heading in the right direction
+
+**SOF Truth #1: Humans are More Important Than Hardware**
+Selection, education, training, professional development, leadership roles
+“Quiet Professionals”
+
+**How Special Ops model above maps to Nina’s areas:**
+* Balanced Professionalism: Team rooms | “sanctuary of trust” | where the junior and senior enlisted can sit and critique each other ruthlessly and keep the discussion open
+* Mission or Money: Constantly losing young talent to defense contractors - have to instill a sense of integrity that they take with them
+* Prestige vs Reputation:  Ruthlessly dismiss prestige behavior early to keep the community reputable 
+
+Silverback: When you can get a sled dog who’s proven himself on the battlefield to shift his mentality and think bigger, can be a hard transition
+
+
+
