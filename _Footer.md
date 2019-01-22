@@ -1,1 +1,1 @@
-The original content belongs to the respective author(s). Notes are meant to be used for informational purposes only - if you choose to quote or reference them, please give credit to the original content creators and myself.
+The original content belongs to the respective author(s). Notes are meant to be used for informational purposes only - if you choose to quote or reference them, please give credit to the original content creators and myself. You can reach me on Twitter: @carlotasage.
