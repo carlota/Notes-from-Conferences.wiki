@@ -22,13 +22,10 @@ Mhackers will create 2 inbox rules to keep fraud attempt hidden
 ***
 
 **Ground Truth**
-
 18 vendors, 6k firmware images, 2.7M binaries & a flaw in the Linux/MIPS stack
 
 Presenters:
-Tim Carstens (algebraic dude, now cybers)
-Parker Thompson
-Mudge
+Tim Carstens (algebraic dude, now cybers) | Parker Thompson | Mudge
 
 CITL: Cyber Independent Testing Lab
 https://cyber-itl.org/
