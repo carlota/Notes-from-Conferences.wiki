@@ -1,4 +1,5 @@
 **BECs and Beyond: Investigating & Defending Office 365**
+
 Doug Bienstock - Mandiant @dougSec (Principal Consultant - 4 yrs at Mandiant)
 (Not here: Josh Madeley - @madeleyjosh)
 
@@ -8,18 +9,19 @@ Key takeaways:
 * Get as savvy with O365 as the attackers are
 
 Some highlights for analysts:
-* Mhackers (malicious hackers) breach network long enough to get credentials, then move to cloud
+* Mhackers (malicious hackers) initially breach network long enough to get credentials, then abandon network to move to cloud
 ** In UserLoggedInEvents, UserLoggedIn “ResultStatus=Succeeded” but look down a couple of lines for “LogonError” =>failure on MFA
 * Mhackers will create 2 inbox rules to keep fraud attempt hidden
-* * Rule #1 hide any signs of compromise detection
-* * * Match messages w/ “phish” “hack” “undeliverable” “spam” and move them to trash
-* * Rule #2 hide any legitimate comms from the vendor they’re spoofing
-* * * The real vendor is going to wonder why the aren’t getting paid
++ Rule #1 hide any signs of compromise detection
+- Match messages w/ “phish” “hack” “undeliverable” “spam” and move them to trash
++ Rule #2 hide any legitimate comms from the vendor they’re spoofing
+- The real vendor is going to wonder why the aren’t getting paid
 * These are hard to find with native search, analyst has to do so manually
 
 ***
 
 **Ground Truth**
+
 18 vendors, 6k firmware images, 2.7M binaries & a flaw in the Linux/MIPS stack
 
 Presenters:
@@ -54,6 +56,7 @@ Calls to Action:
 ***
 
 **Automated Code Architecture Recovery**
+
 @evm_Sec, eve.ftw@gmail.com
 John Hopkins
 
