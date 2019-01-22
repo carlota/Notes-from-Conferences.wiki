@@ -1,4 +1,4 @@
-# BECs and Beyond: Investigating & Defending Office 365
+###BECs and Beyond: Investigating & Defending Office 365
 Doug Bienstock - Mandiant @dougSec (Principal Consultant - 4 yrs at Mandiant)
 (Not here: Josh Madeley - @madeleyjosh)
 
@@ -9,27 +9,13 @@ Key takeaways:
 
 Some highlights for analysts:
 * Mhackers (malicious hackers) breach network long enough to get credentials, then move to cloud
-* * In UserLoggedInEvents, UserLoggedIn “ResultStatus=Succeeded” but look down a couple of lines for “LogonError” =>failure on MFA
+** In UserLoggedInEvents, UserLoggedIn “ResultStatus=Succeeded” but look down a couple of lines for “LogonError” =>failure on MFA
 * Mhackers will create 2 inbox rules to keep fraud attempt hidden
-* * Rule #1 hide any signs of compromise detection
-* * * Match messages w/ “phish” “hack” “undeliverable” “spam” and move them to trash
-* * Rule #2 hide any legitimate comms from the vendor they’re spoofing
-* * * The real vendor is going to wonder why the aren’t getting paid
+** Rule #1 hide any signs of compromise detection
+*** Match messages w/ “phish” “hack” “undeliverable” “spam” and move them to trash
+** Rule #2 hide any legitimate comms from the vendor they’re spoofing
+*** The real vendor is going to wonder why the aren’t getting paid
 * These are hard to find with native search, analyst has to do so manually
-
-***
-
-# Automated Code Architecture Recovery
-@evm_Sec, eve.ftw@gmail.com
-John Hopkins
-
-https://github.com/JHUAPL/CodeCut
-
-Beta reverse engineering tool to take binaries and chunk them up for reverse engineering
-* Tool needs more testing, datasets to refine
-* Needs sources/binaries/artifacts to test against
-
-(Much of the talk is about how binaries are made - worth watching if the talk gets uploaded)
 
 ***
 
@@ -48,6 +34,36 @@ Standardize reporting on consumer reporting
 Vendor-neutral - not funded by vendors
 Partnered w/ Consumer Reports, Digital Standard
 R&D funding from DARPA
+
+CITL is consumer-focused NGO looking to gather and explore large datasets of security data on multiple vendors in a non-partisan, consumer-focused way.
+
+For this example, looked at routers.
+
+Findings included:
+* Perception: Linux MIPS is dying, irrelevant vs 
+* Reality: Linux MIPS = BY FAR the most common architecture in devices in our home, racks, wifi devices
+* ARM64 is a newer architecture, highest scoring hardening, but has a tiny fraction of the market; MIPS is the least hardened, but has biggest market share
+* Can tell there are upstream relationships in multiple vendor sources = Single Point of Failure = Potential Single Point of Fixing
+* Can tell that vendors do not have unified build system/process within their own companies
+
+Calls to Action:
+GET THE DATA, SHARE THE TRENDS!
+Bring data to the discussions and treat this field as a discipline
+Bring data to blow up the holy wars, undo the group think and really understand the difference between what we THINK/FEEL is secure vs what actually is secure
+
+***
+
+# Automated Code Architecture Recovery
+@evm_Sec, eve.ftw@gmail.com
+John Hopkins
+
+https://github.com/JHUAPL/CodeCut
+
+Beta reverse engineering tool to take binaries and chunk them up for reverse engineering
+* Tool needs more testing, datasets to refine
+* Needs sources/binaries/artifacts to test against
+
+(Much of the talk is about how binaries are made - worth watching if the talk gets uploaded)
 
 ***
 
