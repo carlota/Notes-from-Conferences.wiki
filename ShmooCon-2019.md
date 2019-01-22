@@ -11,10 +11,10 @@ Some highlights for analysts:
 * Mhackers (malicious hackers) breach network long enough to get credentials, then move to cloud
 ** In UserLoggedInEvents, UserLoggedIn “ResultStatus=Succeeded” but look down a couple of lines for “LogonError” =>failure on MFA
 * Mhackers will create 2 inbox rules to keep fraud attempt hidden
-** Rule #1 hide any signs of compromise detection
-*** Match messages w/ “phish” “hack” “undeliverable” “spam” and move them to trash
-** Rule #2 hide any legitimate comms from the vendor they’re spoofing
-*** The real vendor is going to wonder why the aren’t getting paid
+* * Rule #1 hide any signs of compromise detection
+* * * Match messages w/ “phish” “hack” “undeliverable” “spam” and move them to trash
+* * Rule #2 hide any legitimate comms from the vendor they’re spoofing
+* * * The real vendor is going to wonder why the aren’t getting paid
 * These are hard to find with native search, analyst has to do so manually
 
 ***
@@ -47,9 +47,9 @@ Findings included:
 * Can tell that vendors do not have unified build system/process within their own companies
 
 Calls to Action:
-GET THE DATA, SHARE THE TRENDS!
-Bring data to the discussions and treat this field as a discipline
-Bring data to blow up the holy wars, undo the group think and really understand the difference between what we THINK/FEEL is secure vs what actually is secure
+* GET THE DATA, SHARE THE TRENDS!
+* Bring data to the discussions and treat this field as a discipline
+* Bring data to blow up the holy wars, undo the group think and really understand the difference between what we THINK/FEEL is secure vs what actually is secure
 
 ***
 
@@ -64,6 +64,30 @@ Beta reverse engineering tool to take binaries and chunk them up for reverse eng
 * Needs sources/binaries/artifacts to test against
 
 (Much of the talk is about how binaries are made - worth watching if the talk gets uploaded)
+
+***
+
+High Confidence Malware Attribution using the Rich Header
+Kevin Bilzer, RJ Joyce, and Seamus Burke
+
+Analysts testing the use of Microsoft’s obfuscated/undocumented Rich Header from the PE File to compare/group malware samples. 
+
+RichHeader:
+* Included in PE files built with the MS compilation toolchain
+* Located between the MSDOS Stub and the PE header
+* Contents are obfuscated, undocumented
+* Started in ’96 or so, people started digging into its in 2004, people worried MS was storing PII in there
+* 2008 article by Daniel Pistelli showed how to de-obsfucate
+* There’s no good way to strip out this header - pretty resistant to malicious tampering
+* Downside: only ~70% of PEfiles had RichHeader
+
+RichPE Hash:
+* Takes things from the Rich Header, IMAGE_FILE_HEADER, IMAGE_OPTIONAL_Header
+* Avoids the Section_Header, that’s often changed by bad guys
+* False Positive Rates = Nice medium between the two industry standards:
+* ImportHash  5% FP > RichPEHash 2.7% FP > PEHash 1.7% FP
+
+Needs more data/testing to confirm
 
 ***
 
