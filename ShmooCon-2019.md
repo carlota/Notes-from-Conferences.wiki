@@ -13,9 +13,9 @@ malicious hackers initially breach network long enough to get credentials, then 
 ** In UserLoggedInEvents, UserLoggedIn “ResultStatus=Succeeded” but look down a couple of lines for “LogonError” =>failure on MFA
 
 Mhackers will create 2 inbox rules to keep fraud attempt hidden
-1.  Rule #1 hide any signs of compromise detection
+**Rule #1** hide any signs of compromise detection
 + Match messages w/ “phish” “hack” “undeliverable” “spam” and move them to trash
-2.  Rule #2 hide any legitimate comms from the vendor they’re spoofing
+**Rule #2** hide any legitimate comms from the vendor they’re spoofing
 + The real vendor is going to wonder why the aren’t getting paid
 * These are hard to find with native search, analyst has to do so manually
 
